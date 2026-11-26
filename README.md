@@ -1,9 +1,9 @@
 <!-- your name and the bounty -->
 # Orbis — National Statistics Atlas — a make.fun entry
 
-[![make.fun bounty](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![my rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/rank/ccxiaoba555.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/ccxiaoba555/makefun-national-statistics-atlas/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/ccxiaoba555/makefun-national-statistics-atlas/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
 
 My entry to make.fun's **"Make the best national statistics site"** bounty ($50 in USDC): a working atlas of national statistics for the world's 32 most populous countries plus world totals — population, GDP, GDP per capita and growth, life expectancy, urbanisation, internet use, unemployment, inflation, CO2 per capita, density, age structure and literacy, every series running 2000 to the latest published year.
 
