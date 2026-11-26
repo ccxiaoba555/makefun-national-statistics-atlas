@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Country profile — Orbis National Statistics Atlas</title>
+<meta name="description" content="Full statistical profile: population, GDP, life expectancy, urbanisation, internet use and more, 2000 to today, with charts and tables.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="countries">
+<header class="site-header" id="site-header"></header>
+
+<main class="wrap">
+  <p class="crumb"><a href="index.html">Home</a> · <a href="index.html#countries">Countries</a> · <span id="crumb-name">Profile</span></p>
+
+  <div id="profile">
+    <div class="country-head">
+      <span class="code-badge" id="ch-badge">—</span>
+      <div>
+        <h1 id="ch-name">Loading...</h1>
+        <div class="meta" id="ch-meta"></div>
+      </div>
+    </div>
+
+    <div class="kpi-grid" id="kpis"></div>
+
+    <section class="section">
+      <h2 id="ex-title">Indicator explorer</h2>
+      <div class="rule"></div>
+      <p class="sub" id="ex-desc"></p>
+      <div class="chip-row" id="ex-chips" style="margin-bottom:16px;"></div>
+      <div class="card chart-card">
+        <div id="ex-chart"></div>
+        <div class="legend" id="ex-legend"></div>
+      </div>
+      <div class="card" style="margin-top:14px;">
+        <h3 style="margin:0 0 8px;">The numbers, year by year</h3>
+        <div style="max-height:330px;overflow:auto;">
+          <table class="data"><thead><tr><th>Year</th><th id="th-country">Country</th><th>World</th><th>Share / gap</th></tr></thead><tbody id="ex-table"></tbody></table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Age structure</h2>
+      <div class="rule"></div>
+      <div class="split">
+        <div class="card"><h3 style="margin:0 0 10px;" id="age-now-t">Latest</h3><div id="age-now"></div></div>
+        <div class="card"><h3 style="margin:0 0 10px;">In 2000</h3><div id="age-then"></div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Where it ranks</h2>
+      <div class="rule"></div>
+      <p class="sub">This country's rank among the 32 covered countries, by each indicator's latest published value. Click through for the full table.</p>
+      <div class="chip-row" id="ranks"></div>
+    </section>
+
+    <section class="section">
+      <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+        <a class="btn ghost" id="prev-c" href="#">← Previous by population</a>
+        <a class="btn" href="compare.html" id="cmp-link">Compare this country</a>
+        <a class="btn ghost" id="next-c" href="#">Next by population →</a>
+      </div>
+    </section>
+  </div>
+
+  <div id="notfound" class="hidden">
+    <section class="hero"><h1>Which country?</h1>
+    <p class="lede">That code is not in the atlas. Pick one from <a href="index.html#countries">the full list</a>.</p></section>
+  </div>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="country.js"></script>
+</body>
+</html>

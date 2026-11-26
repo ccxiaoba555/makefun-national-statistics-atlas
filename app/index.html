@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbis — National Statistics Atlas</title>
+<meta name="description" content="Population, economies, health, cities and environment: real national statistics for the world's 32 most populous countries, with charts, rankings and comparisons.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<header class="site-header" id="site-header"></header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Every country, <em>in numbers</em>.</h1>
+    <p class="lede">Orbis is a working atlas of national statistics — how many people, how rich, how long-lived, how urban, how connected — for the 32 most populous countries on Earth and the world they add up to. Real figures throughout, every chart drawn from the same frozen dataset, every control live.</p>
+    <div class="stat-grid">
+      <div class="stat"><div class="k">World population</div><div class="v num" id="hs-pop">—</div><div class="d" id="hs-pop-d">people on Earth</div></div>
+      <div class="stat amber"><div class="k">World GDP</div><div class="v num" id="hs-gdp">—</div><div class="d" id="hs-gdp-d">current US dollars</div></div>
+      <div class="stat"><div class="k">Median life expectancy</div><div class="v num" id="hs-life">—</div><div class="d">across the 32 countries</div></div>
+      <div class="stat amber"><div class="k">Countries covered</div><div class="v num" id="hs-n">—</div><div class="d" id="hs-share">of humanity lives in them</div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>The world since 2000</h2>
+    <div class="rule"></div>
+    <p class="sub">A quarter-century of the two biggest numbers there are. Both series are the World Bank's world aggregates, 2000 to the latest year published.</p>
+    <div class="chart-grid">
+      <div class="card chart-card"><h3>World population</h3><p class="cap">Total population, world · billions of people</p><div id="ch-worldpop"></div></div>
+      <div class="card chart-card"><h3>World GDP</h3><p class="cap">Gross domestic product, world · current US$</p><div id="ch-worldgdp"></div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Population of the giants</h2>
+    <div class="rule"></div>
+    <p class="sub">The ten most populous countries, latest published year. India passed China in 2023; between them they hold more than a third of humanity. Click any bar for the full country profile.</p>
+    <div class="card"><div id="top10"></div></div>
+  </section>
+
+  <section class="section">
+    <h2>Rankings at a glance</h2>
+    <div class="rule"></div>
+    <p class="sub">Fourteen indicators, every country ranked. Pick one to open the full table — you can change the year there too.</p>
+    <div class="chip-row" id="ind-chips"></div>
+  </section>
+
+  <section class="section" id="countries">
+    <h2>All countries</h2>
+    <div class="rule"></div>
+    <div class="toolbar">
+      <input type="search" id="cq" placeholder="Filter by name or capital..." aria-label="Filter countries">
+      <select id="csort" aria-label="Sort countries">
+        <option value="pop">Sort: population</option>
+        <option value="gdp">Sort: GDP</option>
+        <option value="gdppc">Sort: GDP per capita</option>
+        <option value="life">Sort: life expectancy</option>
+        <option value="name">Sort: name A-Z</option>
+      </select>
+    </div>
+    <div class="country-grid" id="grid"></div>
+    <p class="cap" id="grid-note" style="color:var(--mut);font-size:13.5px;margin-top:12px;"></p>
+  </section>
+
+  <section class="section" id="method">
+    <h2>Method &amp; sources</h2>
+    <div class="rule"></div>
+    <div class="card">
+      <p><b>Where the figures come from.</b> Every number on this site is a real published statistic from the World Bank's Open Data (api.worldbank.org) — the same series national statistics offices report into — retrieved on 26 November 2026 and stored in the site's own data file, so no page ever phones home. Series run from 2000 to the latest year each indicator has reached; where a year is missing, charts and tables use the most recent published value and say which year it is.</p>
+      <p><b>Definitions.</b> GDP is at market prices in current US dollars. Unemployment is the ILO modelled estimate. CO2 per capita excludes land-use change (AR5 metrics). Literacy is the UNESCO adult rate and is published only in census years, so its "latest" can be older than the others. Population density divides midyear population by land area.</p>
+      <p><b>What Orbis is.</b> An original, independent atlas built for readers, not an official statistics office. Figures are rounded for display; rankings are computed from the unrounded values held in the data file.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="home.js"></script>
+</body>
+</html>

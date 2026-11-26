@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare countries — Orbis National Statistics Atlas</title>
+<meta name="description" content="Put up to three countries head to head on any indicator: overlay charts, indexed growth and the numbers side by side.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="compare">
+<header class="site-header" id="site-header"></header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Compare countries</h1>
+    <p class="lede">Up to three countries, one indicator, one chart. Switch to indexed mode to compare the <i>pace</i> of change rather than the level — every line rebased to 100 in its first year.</p>
+  </section>
+
+  <section class="section" style="margin-top:18px;">
+    <div class="chip-row" style="margin-bottom:16px;" id="presets">
+      <button class="chip" data-p="USA,CHN,DEU">Largest economies</button>
+      <button class="chip" data-p="IND,CHN,USA">Population giants</button>
+      <button class="chip" data-p="CHN,IND,BRA">BRICS three</button>
+      <button class="chip" data-p="JPN,ESP,ITA">Longest lives</button>
+      <button class="chip" data-p="NGA,ETH,COD">Youngest populations</button>
+    </div>
+    <div class="ctl">
+      <label>Country A <select id="sel-a"></select></label>
+      <label>Country B <select id="sel-b"></select></label>
+      <label>Country C <select id="sel-c"></select></label>
+      <label>Indicator <select id="sel-ind"></select></label>
+      <label>Mode <select id="sel-mode">
+        <option value="abs">Actual values</option>
+        <option value="idx">Indexed (first year = 100)</option>
+      </select></label>
+    </div>
+    <div class="card chart-card">
+      <h3 id="cmp-title">—</h3>
+      <p class="cap" id="cmp-cap"></p>
+      <div id="cmp-chart"></div>
+      <div class="legend" id="cmp-legend"></div>
+    </div>
+    <div class="card" style="margin-top:14px;padding:6px 20px;">
+      <table class="data">
+        <thead><tr><th>Country</th><th>Latest</th><th>Year</th><th>First (2000)</th><th>Change</th><th>Avg / year</th></tr></thead>
+        <tbody id="cmp-table"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="compare.js"></script>
+</body>
+</html>

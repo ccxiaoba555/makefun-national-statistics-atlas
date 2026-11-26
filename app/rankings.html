@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rankings — Orbis National Statistics Atlas</title>
+<meta name="description" content="Rank all 32 countries by population, GDP, life expectancy, urbanisation, internet use, CO2 and more, in any year from 2000 on.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="rankings">
+<header class="site-header" id="site-header"></header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Rankings</h1>
+    <p class="lede" id="rk-desc">Every covered country, ranked.</p>
+  </section>
+
+  <section class="section" style="margin-top:18px;">
+    <div class="ctl">
+      <label>Indicator <select id="rk-ind"></select></label>
+      <label>Year <select id="rk-year">
+        <option value="latest">Latest published</option>
+        <option value="2024">2024</option>
+        <option value="2020">2020</option>
+        <option value="2015">2015</option>
+        <option value="2010">2010</option>
+        <option value="2005">2005</option>
+        <option value="2000">2000</option>
+      </select></label>
+      <label>Order <select id="rk-dir">
+        <option value="desc">Highest first</option>
+        <option value="asc">Lowest first</option>
+      </select></label>
+    </div>
+    <p class="sub" id="rk-summary" style="margin-bottom:14px;"></p>
+    <div class="card" style="padding:6px 20px;">
+      <table class="data">
+        <thead><tr><th style="width:52px;">Rank</th><th>Country</th><th id="rk-th-val">Value</th><th class="bar-cell"></th><th style="width:74px;">Year</th></tr></thead>
+        <tbody id="rk-body"></tbody>
+      </table>
+    </div>
+    <p style="color:var(--mut);font-size:13.5px;margin-top:12px;">Years shown are the year each figure actually belongs to: where an indicator has not published the requested year for a country, its most recent earlier value is used. The world row is a reference, not a competitor.</p>
+  </section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="rankings.js"></script>
+</body>
+</html>
